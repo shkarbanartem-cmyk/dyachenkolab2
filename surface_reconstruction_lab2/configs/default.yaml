@@ -1,0 +1,22 @@
+dataset:
+  archive: data/raw/19.zip
+  extract_dir: data/extracted
+  include_combined_scene: false
+point_cloud:
+  points_per_object: 768
+  noise_std: 0.0
+  seed: 42
+reconstruction:
+  methods:
+    - convex_hull
+    - alpha_shape
+    - voxel_surface
+  alpha_shape:
+    alpha_factor: 3.0
+  voxel_surface:
+    grid_size: 28
+metrics:
+  sample_points: 1536
+  seed: 123
+outputs:
+  root: outputs
